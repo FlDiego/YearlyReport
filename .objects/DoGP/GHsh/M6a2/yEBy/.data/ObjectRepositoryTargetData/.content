@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="jAtjbHcciUa2k5QZUDg1Eg" Reference="5eEjL0WQX0iJ1zgmy6nz9g/yEByZcm4AEq5G54pLq3rAg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/home" CVScreenId="93b54ee2-079f-4a85-91db-0f5869f1eb6d" CvElementArea="330, 495, 256, 61" CvTextArea="416, 514, 116, 20" CvTextArgument="Work Items" CvType="Button" DesignTimeRectangle="333, 497, 250, 57" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='                          Work Items' parentid='dashmenu' tag='BUTTON' /&gt;" Guid="f753730a-e76f-4f94-abfc-fbd76b064559" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Dashboard' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="93b54ee2-079f-4a85-91db-0f5869f1eb6d" CvElementArea="331, 426, 256, 61" CvTextArea="408, 444, 127, 25" CvTextArgument="User options" CvType="Button" DesignTimeRectangle="333, 428, 250, 57" ElementType="Button" FuzzySelectorArgument="&lt;webctrl parentid='dashmenu' tag='BUTTON' type='button' class='btn btn-default btn-lg dropdown-toggle' aaname='                  User options' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='User options' /&gt;" Guid="76cf6cda-7c06-447a-933c-382f0a157adc" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="0c2a8d4ba34d3894227c11074048d760.png" xmlns="">0B9BHd5nqQkWjgCPI73KvNA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

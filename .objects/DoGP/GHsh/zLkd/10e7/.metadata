@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Report-IT231232-3.csv",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "10e7x7IyY0efpaKtLuOPqw",
+  "Reference": "5eEjL0WQX0iJ1zgmy6nz9g/10e7x7IyY0efpaKtLuOPqw",
+  "ParentRef": "5eEjL0WQX0iJ1zgmy6nz9g/zLkdT3yo40-9S8_qpiaU5A",
+  "Created": "2026-02-13T21:34:49.0578522Z",
+  "Updated": "2026-02-13T21:34:49.0578522Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Log Out",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "rdqNchGfgUG9g_UPh7DKmA",
+  "Reference": "5eEjL0WQX0iJ1zgmy6nz9g/rdqNchGfgUG9g_UPh7DKmA",
+  "ParentRef": "5eEjL0WQX0iJ1zgmy6nz9g/1S_QIM38DUKOWlTQZsqRzQ",
+  "Created": "2026-02-13T02:24:04.6890533Z",
+  "Updated": "2026-02-13T02:24:04.6890533Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

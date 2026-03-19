@@ -1,0 +1,13 @@
+﻿{
+  "Name": "New application",
+  "Type": "Screen",
+  "Id": "8vfFix00BEmO1VWz8dSkpw",
+  "Reference": "5eEjL0WQX0iJ1zgmy6nz9g/8vfFix00BEmO1VWz8dSkpw",
+  "ParentRef": "5eEjL0WQX0iJ1zgmy6nz9g/GHsheY-KB0Ou2BRKlrX5hg",
+  "Created": "2026-02-14T01:35:34.4065621Z",
+  "Updated": "2026-02-14T01:35:34.4065621Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

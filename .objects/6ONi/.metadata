@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome SHA-1 Hash Generator Online Tool",
+  "Type": "App",
+  "Id": "6ONiLZwJDkqoTmA5TyJ6dg",
+  "Reference": "5eEjL0WQX0iJ1zgmy6nz9g/6ONiLZwJDkqoTmA5TyJ6dg",
+  "Created": "2026-02-13T03:26:59.7703459Z",
+  "Updated": "2026-02-13T03:26:59.7703459Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
